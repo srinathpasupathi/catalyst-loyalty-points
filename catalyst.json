@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": ["loyalty_points"],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}

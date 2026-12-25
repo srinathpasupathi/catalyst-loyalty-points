@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "loyalty_points",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "TILL_KEY": "replace-me",
+      "STAFF_KEY": "replace-me-too"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

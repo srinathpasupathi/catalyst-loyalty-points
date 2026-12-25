@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Staff: customer balances</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Customer balances</h1>
+    <p id="notice" role="status"></p>
+
+    <form id="login">
+      <label>Staff key
+        <input name="key" type="password" autocomplete="off" required>
+      </label>
+      <button>Open</button>
+    </form>
+
+    <div id="desk" hidden>
+      <form id="find">
+        <label>Customer ID
+          <input name="customer" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40" placeholder="card-1042" required>
+        </label>
+        <div class="row">
+          <button>Show</button>
+          <button id="create" type="button" class="plain">New customer</button>
+        </div>
+      </form>
+
+      <section id="customer" aria-labelledby="customer-title" hidden>
+        <h2 id="customer-title"></h2>
+        <p id="balance"><strong id="balance-number"></strong> <span id="balance-label"></span></p>
+        <p id="expiry" class="small"></p>
+        <p id="problem" class="bad" hidden></p>
+
+        <form id="change">
+          <div class="row">
+            <label>Order ID<input name="order" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" required></label>
+            <label><span id="points-label"></span><input name="points" type="number" inputmode="numeric" min="1" max="1000000" step="1" required></label>
+          </div>
+          <label>Note, optional<input name="note" autocomplete="off" maxlength="200"></label>
+          <div class="row">
+            <button id="add" type="button">Add</button>
+            <button id="redeem" type="button">Redeem</button>
+          </div>
+        </form>
+
+        <h3>Entries</h3>
+        <p id="shown" class="small"></p>
+        <ul id="entries"></ul>
+      </section>
+
+      <section aria-labelledby="books-title">
+        <h2 id="books-title">Books</h2>
+        <button id="check" type="button" class="plain">Count everything again</button>
+        <div id="check-answer" role="status"></div>
+        <form id="export">
+          <div class="row">
+            <label>From<input name="from" type="date" required></label>
+            <label>To<input name="to" type="date" required></label>
+          </div>
+          <p class="small">Whole days in UTC, both included.</p>
+          <button class="plain">Download CSV</button>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
