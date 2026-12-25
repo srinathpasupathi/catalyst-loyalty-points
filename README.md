@@ -4,6 +4,8 @@ Points or gift card balances for a shop on Catalyst by Zoho: an append-only ledg
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **This is not a payment system.** It keeps a number for each customer. It does not take, hold or pay out money, and it is not bookkeeping software. The rules for gift cards differ by country: how long they must be valid, when you must pay out the rest, how to tax them, and whether you need a licence. Ask someone who knows the rules where you sell before you use it for gift cards.
 
 - A balance never goes below zero, also when 20 redemptions arrive at the same moment.
